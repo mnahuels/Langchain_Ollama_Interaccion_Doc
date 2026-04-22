@@ -1,0 +1,26 @@
+Pregunta : Como resuelve los problemas la programacion de restricciones?
+
+Respuesta : La programación de restricciones (PR) es un enfoque para resolver problemas complejos que involucran variables interdependientes y limitaciones.
+ Aquí te presento cómo se abordan los problemas utilizando Modelamiento del problema Se describe el problema en términos de variables, restricciones y objetivo. 
+ Las restricciones representan las limitaciones o condicionales que debemos cumplir.(Contuniando un par de parrafos mas, pero lo corte.)
+
+ Misma pregunta al modelo con el acceso al documento en este caso un libro de clases
+ Usado en una materia de la UTN-FRCU(Materia investigacion Operativa).
+ Respuesta: 
+ La programación de restricción (PR) resuelve los problemas mediante el uso de una combinación de técnicas, como la propagación de restricciones y el árbol de búsqueda. 
+ Primero, se utilizan las restricciones para reducir los dominios de las variables a rangos más estrechos, lo que permite eliminar algunas combinaciones posibles. 
+ Luego, se utiliza un árbol de búsqueda "inteligente" para explorar los subespacios factibles y encontrar las soluciones óptimas.
+
+Que es exactamente lo que se encuentra en el libro, luego informandonos de que paginas saco la informacion 
+Obtenemos
+[(728, 'src/IA_Libro_HamdyTaha.pdf'),
+ (728, 'src/IA_Libro_HamdyTaha.pdf'),
+ (426, 'src/IA_Libro_HamdyTaha.pdf')]
+
+Donde exactamente en esos puntos donde se habla de la programacion de restricciones.
+Siendo la definicion de la pagina 426:
+La programación de restricción resuelve el problema
+produciendo dominios más estrechos para las variables y luego aplicando un árbol de
+búsqueda “inteligente” para hallar las soluciones factibles.
+
+Practicamente la solucion que nos dio nuestro Modelo. Siendo muy util para estudiar de bibliografias especificas.
